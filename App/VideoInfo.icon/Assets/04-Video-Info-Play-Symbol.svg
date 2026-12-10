@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 640 640"><title>Video Info — Play Symbol</title><defs><linearGradient id="play" gradientUnits="userSpaceOnUse" x1="151" y1="250" x2="260" y2="399"><stop offset="0" stop-color="#fff9eb" /><stop offset="1" stop-color="#f3d5b7" /></linearGradient></defs><g transform="translate(62 62)"><path id="play-symbol" fill="url(#play)" d="M151 263 C151 253 162 246 171 252 L270 313 C279 319 280 329 270 336 L172 400 C162 406 151 400 151 390 Z" /></g></svg>

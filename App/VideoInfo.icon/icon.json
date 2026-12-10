@@ -4,29 +4,60 @@
     {
       "layers" : [
         {
-          "fill-specializations" : [
+          "image-name" : "04-Video-Info-Play-Symbol.svg",
+          "name" : "04-Video-Info-Play-Symbol"
+        },
+        {
+          "image-name" : "03-Video-Info-Front-Card.svg",
+          "name" : "03-Video-Info-Front-Card",
+          "opacity-specializations" : [
             {
-              "value" : "system-light"
+              "value" : 0.98
             },
             {
               "appearance" : "dark",
-              "value" : "none"
+              "value" : 0.98
+            },
+            {
+              "appearance" : "tinted",
+              "value" : 0.98
             }
-          ],
-          "image-name" : "05-Play-Glyph.svg",
-          "name" : "05-Play-Glyph"
+          ]
         },
         {
-          "image-name" : "04-Front-Blue-Tile.svg",
-          "name" : "04-Front-Blue-Tile"
+          "image-name" : "02-Video-Info-Middle-Card.svg",
+          "name" : "02-Video-Info-Middle-Card",
+          "opacity-specializations" : [
+            {
+              "value" : 0.9
+            },
+            {
+              "appearance" : "dark",
+              "value" : 0.8
+            },
+            {
+              "appearance" : "tinted",
+              "value" : 0.9
+            }
+          ]
         },
         {
-          "image-name" : "03-Middle-Blue-Violet-Tile.svg",
-          "name" : "03-Middle-Blue-Violet-Tile"
-        },
-        {
-          "image-name" : "02-Rear-Purple-Tile.svg",
-          "name" : "02-Rear-Purple-Tile"
+          "blend-mode" : "normal",
+          "image-name" : "01-Video-Info-Rear-Card.svg",
+          "name" : "01-Video-Info-Rear-Card",
+          "opacity-specializations" : [
+            {
+              "value" : 1
+            },
+            {
+              "appearance" : "dark",
+              "value" : 0.8
+            },
+            {
+              "appearance" : "tinted",
+              "value" : 0.8
+            }
+          ]
         }
       ],
       "shadow" : {
